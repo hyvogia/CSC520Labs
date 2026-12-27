@@ -48,8 +48,12 @@ int main(int argc, char* argv[]) {
         list.add(stoi(strings[i]));
     }
     
-    cout << fixed << setprecision(2);
-    cout << "Average: " << list.findAvg() << endl;
+    double avg = list.findAvg();
+    if (avg == (int)avg) {
+        cout << "Average: " << (int)avg << endl;
+    } else {
+        cout << "Average: " << fixed << setprecision(2) << avg << endl;
+    }
     cout << "Max: " << list.findMax() << endl;
     cout << "Min: " << list.findMin() << endl;
 
